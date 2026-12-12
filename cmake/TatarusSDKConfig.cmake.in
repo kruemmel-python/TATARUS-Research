@@ -1,0 +1,7 @@
+@PACKAGE_INIT@
+if(@TATARUS_BUILD_CORTEX@)
+    include(CMakeFindDependencyMacro)
+    find_dependency(Threads)
+endif()
+include("${CMAKE_CURRENT_LIST_DIR}/TatarusSDKTargets.cmake")
+check_required_components(TatarusSDK)

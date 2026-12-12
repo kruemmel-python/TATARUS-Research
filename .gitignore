@@ -1,0 +1,7 @@
+# Reproducible build output is generated locally and not versioned.
+build-*/
+reproduction-results/
+
+# Temporary editor and document files.
+*.tmp
+~$*.docx

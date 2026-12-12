@@ -1,0 +1,19 @@
+{
+  "release_status": "private GitHub release candidate - public release pending explicit author approval",
+  "scientific_replication_package_version": "v0.1.0",
+  "tatarus_sdk_version": "4.0.0",
+  "release_date": "2026-12-13",
+  "author": "Ralf Krümmel",
+  "affiliation": "Independent Researcher, Leipzig, Germany",
+  "orcid": "https://orcid.org/0009-0004-2134-2453",
+  "github_profile": "https://github.com/kruemmel-python",
+  "software_license": "GPL-3.0-only",
+  "study_license": "CC-BY-4.0",
+  "intended_destinations": [
+    "OSF Preprints",
+    "GitHub",
+    "Zenodo"
+  ],
+  "doi": null,
+  "public_repository_url": "https://github.com/kruemmel-python/TATARUS-Research"
+}

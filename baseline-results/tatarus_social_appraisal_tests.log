@@ -1,0 +1,7 @@
+[PASS] 1. Neutral & disabled baseline invariant (diff < 1e-9)
+[PASS] 2. Joy vs Reproach (same arousal 0.82): HR joy=49.7071 vs rep=53.0418 | DA joy=0.0384375 vs rep=0.02 | Symp joy=0.46845 vs rep=0.477192
+[PASS] 3. Threat -> Clarification recovery: threat 0.375095 -> 0.098375, hypo 0.0772773 -> 0.0174576
+[PASS] 4. Duplicate vs Repeat, 2-Stage Precursor, Self-Voice, Reset Isolation & Speaker Fear
+[PASS] 5. Social reassurance does NOT suppress hypoxia or spinal reflex: safety=0.63047 ntsChem=0.392233/0.392251 normoxicReflex=1/1
+[PASS] 6. Silent output measurable effect (no TTS/reply): dHypo=0.107223 dSymp=0.0146218 dHR=1.77436 dNora=6.89993e-05
+ALL 6 PART-A C++20 SOCIAL APPRAISAL & ORGANISM TESTS PASSED.

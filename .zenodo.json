@@ -1,0 +1,25 @@
+{
+  "title": "TATARUS Scientific Replication Package",
+  "description": "<p>Reproducible source snapshot, bilingual preprint manuscripts, integration-validation scripts, baseline logs, checksums, and publication metadata for the TATARUS contextual memory formation study.</p>",
+  "creators": [
+    {
+      "name": "Krümmel, Ralf",
+      "affiliation": "Independent Researcher, Leipzig, Germany",
+      "orcid": "0009-0004-2134-2453"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "version": "v0.1.0",
+  "upload_type": "software",
+  "publication_date": "2026-12-13",
+  "access_right": "open",
+  "keywords": [
+    "computational neuroscience",
+    "biophysical simulation",
+    "synthetic cognition",
+    "continual learning",
+    "embodied artificial intelligence",
+    "complex adaptive systems"
+  ],
+  "notes": "TATARUS SDK 4.0.0 is retained unchanged. Source code is GPL-3.0-only; manuscripts and original publication metadata are CC-BY-4.0. DOI is minted only after authorized archival."
+}

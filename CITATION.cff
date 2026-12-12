@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the exact archived release."
+type: software
+title: "TATARUS Scientific Replication Package"
+version: "v0.1.0"
+date-released: "2026-12-13"
+license: GPL-3.0-only
+abstract: "Reproducible source snapshot and integration-validation material for the contextual memory formation study of TATARUS SDK NERVUS."
+
+repository-code: "https://github.com/kruemmel-python/TATARUS-Research"
+authors:
+  - family-names: "Krümmel"
+    given-names: "Ralf"
+    affiliation: "Independent Researcher, Leipzig, Germany"
+    orcid: "https://orcid.org/0009-0004-2134-2453"
+keywords:
+  - "computational neuroscience"
+  - "biophysical simulation"
+  - "synthetic cognition"
+  - "continual learning"
+  - "embodied artificial intelligence"
