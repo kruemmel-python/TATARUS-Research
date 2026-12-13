@@ -12,7 +12,11 @@ The release documents an executable neurobiologically inspired software model. I
 
 Source code is GPL-3.0-only. The manuscript and original publication metadata are CC BY 4.0.
 
-Cite the exact Zenodo version DOI: https://doi.org/10.5281/zenodo.25139090. Zenodo concept DOI: https://doi.org/10.5281/zenodo.25139088. Zenodo record: https://zenodo.org/records/25139090. This archived release corresponds to immutable Git tag research-v0.1.0; do not create a redundant Zenodo archive for later metadata-only commits.
+Software citation: Krümmel R. TATARUS Scientific Replication Package v0.1.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25139090. Software concept DOI: https://doi.org/10.5281/zenodo.25139088. Zenodo record: https://zenodo.org/records/25139090.
+
+Scientific preprint citation: Krümmel R. Context-Dependent Memory Formation in the TATARUS Agent System. Zenodo; 2026. https://doi.org/10.5281/zenodo.25139521. Preprint concept DOI: https://doi.org/10.5281/zenodo.25139520.
+
+This archived software release corresponds to immutable Git tag research-v0.1.0; do not create a redundant Zenodo archive for later metadata-only commits.
 
 Author: Ralf Krümmel — Independent Researcher, Leipzig, Germany
 ORCID: https://orcid.org/0009-0004-2134-2453

@@ -4,7 +4,7 @@ German title
 Kontextgebundene Gedächtnisbildung im TATARUS Agentsystem
 
 English title
-Contextual Memory Formation in the TATARUS Agent System
+Context-Dependent Memory Formation in the TATARUS Agent System
 
 Author: Ralf Krümmel
 Affiliation: Independent Researcher, Leipzig, Germany
@@ -22,9 +22,13 @@ Exact archived software release DOI: https://doi.org/10.5281/zenodo.25139090
 Zenodo concept DOI: https://doi.org/10.5281/zenodo.25139088
 Zenodo record: https://zenodo.org/records/25139090
 Immutable archive tag: research-v0.1.0
-Replication package version: v0.1.0
+Replication package version: v0.1.0
+
+Independently published Zenodo preprint DOI: https://doi.org/10.5281/zenodo.25139521
+Preprint concept DOI: https://doi.org/10.5281/zenodo.25139520
+Preprint record: https://zenodo.org/records/25139521
 TATARUS SDK version: 4.0.0
 
 The manuscript/preprint licence is CC BY 4.0. The package preserves GPL-3.0-only for the source code; the two licences apply to their respective material scopes.
 
-Submission status: metadata and separate German and English preprint documents are prepared for author-controlled OSF Preprints upload. No OSF preprint has been submitted or published by this update.
+Submission status: the scientific preprint was independently published on Zenodo on 13 December 2026. No OSF Preprints record has been submitted or published by this repository update.

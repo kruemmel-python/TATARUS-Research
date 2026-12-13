@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the exact archived release."
+message: "Cite the exact archived software release; use the preferred citation for the independently published scientific preprint."
 type: software
 title: "TATARUS Scientific Replication Package"
 version: "v0.1.0"
@@ -10,6 +10,28 @@ license: GPL-3.0-only
 abstract: "Reproducible source snapshot and integration-validation material for the contextual memory formation study of TATARUS SDK NERVUS."
 
 repository-code: "https://github.com/kruemmel-python/TATARUS-Research"
+
+preferred-citation:
+
+  type: article
+
+  title: "Context-Dependent Memory Formation in the TATARUS Agent System"
+
+  authors:
+
+    - family-names: "Krümmel"
+
+      given-names: "Ralf"
+
+      affiliation: "Independent Researcher, Leipzig, Germany"
+
+      orcid: "https://orcid.org/0009-0004-2134-2453"
+
+  date-published: "2026-12-13"
+
+  doi: 10.5281/zenodo.25139521
+
+  url: "https://zenodo.org/records/25139521"
 authors:
   - family-names: "Krümmel"
     given-names: "Ralf"
