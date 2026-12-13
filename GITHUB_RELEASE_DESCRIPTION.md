@@ -12,7 +12,7 @@ The release documents an executable neurobiologically inspired software model. I
 
 Source code is GPL-3.0-only. The manuscript and original publication metadata are CC BY 4.0.
 
-Cite the exact Zenodo version DOI once minted. Zenodo version DOI: to be added after authorized archival. Zenodo concept DOI: to be added after authorized archival.
+Cite the exact Zenodo version DOI: https://doi.org/10.5281/zenodo.25139090. Zenodo concept DOI: https://doi.org/10.5281/zenodo.25139088. Zenodo record: https://zenodo.org/records/25139090. This archived release corresponds to immutable Git tag research-v0.1.0; do not create a redundant Zenodo archive for later metadata-only commits.
 
 Author: Ralf Krümmel — Independent Researcher, Leipzig, Germany
 ORCID: https://orcid.org/0009-0004-2134-2453

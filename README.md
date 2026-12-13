@@ -1,6 +1,6 @@
 # TATARUS Scientific Replication Package v0.1.0
 
-Private GitHub release candidate. No public upload or DOI has been made.
+The immutable scientific replication package v0.1.0 is archived on Zenodo. Its exact version DOI is https://doi.org/10.5281/zenodo.25139090; the Zenodo concept DOI for all versions is https://doi.org/10.5281/zenodo.25139088. The record is https://zenodo.org/records/25139090.
 
 ## English
 
@@ -29,4 +29,4 @@ ORCID: https://orcid.org/0009-0004-2134-2453
 GitHub repository (private pending public-release approval): https://github.com/kruemmel-python/TATARUS-Research
 Intended destinations: OSF Preprints, GitHub, Zenodo
 
-The manuscript and original publication metadata are licensed under CC BY 4.0. The source code remains GPL-3.0-only. Before public publication, complete RELEASE_APPROVAL_CHECKLIST.md and confirm final metadata in the publication accounts.
+The manuscript and original publication metadata are licensed under CC BY 4.0. The source code remains GPL-3.0-only. The immutable archive is identified by Git tag research-v0.1.0; subsequent metadata commits and the separate preprint documents do not alter that archive. See ARCHIVED_RELEASE_INTEGRITY.md for the separation between the archived checksum manifest and current metadata. The independent preprint materials in preprints/ are prepared for author-controlled OSF Preprints submission and no OSF record has been created by this repository update.

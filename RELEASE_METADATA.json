@@ -1,5 +1,5 @@
 {
-  "release_status": "private GitHub release candidate - public release pending explicit author approval",
+  "release_status": "Zenodo archived v0.1.0; separate preprint materials prepared; no OSF preprint published",
   "scientific_replication_package_version": "v0.1.0",
   "tatarus_sdk_version": "4.0.0",
   "release_date": "2026-12-13",
@@ -14,6 +14,12 @@
     "GitHub",
     "Zenodo"
   ],
-  "doi": null,
+  "doi": "10.5281/zenodo.25139090",
+
+  "concept_doi": "10.5281/zenodo.25139088",
+
+  "zenodo_record": "https://zenodo.org/records/25139090",
+
+  "immutable_archive_tag": "research-v0.1.0",
   "public_repository_url": "https://github.com/kruemmel-python/TATARUS-Research"
 }

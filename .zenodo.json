@@ -21,5 +21,5 @@
     "embodied artificial intelligence",
     "complex adaptive systems"
   ],
-  "notes": "TATARUS SDK 4.0.0 is retained unchanged. Source code is GPL-3.0-only; manuscripts and original publication metadata are CC-BY-4.0. DOI is minted only after authorized archival."
+  "notes": "TATARUS SDK 4.0.0 is retained unchanged. Source code is GPL-3.0-only; manuscripts and original publication metadata are CC-BY-4.0. The immutable v0.1.0 archive is published at DOI 10.5281/zenodo.25139090; the Zenodo concept DOI is 10.5281/zenodo.25139088. Do not archive metadata-only commits as a duplicate release."
 }

@@ -17,9 +17,14 @@ Abstract
 TATARUS is a stateful, neurobiologically inspired agent system whose memory processes are influenced by multimodal experience and coupled organism state. This bilingual software study documents the implemented path from sensory input and interoception through segmented dendrites, eligibility, neuromodulation, consolidation, structural maintenance, assembly state, and bounded recall. The corresponding package contains the exact source snapshot, reproducible integration tests, baseline logs, and checksums. The evidence establishes software executability and integration for the documented build; it does not establish biological equivalence, consciousness, or a quantified solution to catastrophic forgetting.
 
 Related material
-Versioned source repository: https://github.com/kruemmel-python/TATARUS-Research (private pending public-release approval)
-Exact archived software release DOI: add after Zenodo publication
+Versioned source repository: https://github.com/kruemmel-python/TATARUS-Research (current repository metadata; visibility is controlled separately)
+Exact archived software release DOI: https://doi.org/10.5281/zenodo.25139090
+Zenodo concept DOI: https://doi.org/10.5281/zenodo.25139088
+Zenodo record: https://zenodo.org/records/25139090
+Immutable archive tag: research-v0.1.0
 Replication package version: v0.1.0
 TATARUS SDK version: 4.0.0
 
-The manuscript/preprint licence is CC BY 4.0. The package preserves GPL-3.0-only for the source code; the two licences apply to their respective material scopes.
+The manuscript/preprint licence is CC BY 4.0. The package preserves GPL-3.0-only for the source code; the two licences apply to their respective material scopes.
+
+Submission status: metadata and separate German and English preprint documents are prepared for author-controlled OSF Preprints upload. No OSF preprint has been submitted or published by this update.

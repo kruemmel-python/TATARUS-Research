@@ -3,7 +3,9 @@ message: "If you use this software, please cite the exact archived release."
 type: software
 title: "TATARUS Scientific Replication Package"
 version: "v0.1.0"
-date-released: "2026-12-13"
+date-released: "2026-12-13"
+
+doi: 10.5281/zenodo.25139090
 license: GPL-3.0-only
 abstract: "Reproducible source snapshot and integration-validation material for the contextual memory formation study of TATARUS SDK NERVUS."
 
